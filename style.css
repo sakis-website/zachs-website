@@ -1,0 +1,6 @@
+body { font-family: 'Inter', sans-serif; }
+.font-display { font-family: 'Syne', sans-serif; }
+@media print {
+  header, #videos, #gallery, #contact, footer { display: none !important; }
+  body { background: #ffffff !important; color: #111111 !important; }
+}

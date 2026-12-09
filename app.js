@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const { profile, discography, videos, gallery, liveProject } = SITE_DATA;
+const { profile, discography, videos, gallery, liveProject, press } = SITE_DATA;
   document.getElementById("hero-bio").textContent = profile.shortBio;
   document.getElementById("epk-short-bio").textContent = profile.shortBio;
   document.getElementById("hero-video").src = `https://www.youtube.com/embed/${profile.featuredYoutubeId}`;
@@ -105,5 +105,26 @@ press: [
       excerpt: "A comprehensive feature exploring Sakis Zachariades' four-decade musical journey, from his studies at GIT in Los Angeles to his contemporary jazz-rock fusion recordings and latest album ALIA.",
       url: "https://jazzlatitude.com/sakis-zachariades-from-thessaloniki-to-the-world-of-jazz-fusion/"
     }
-    // Όποτε βγαίνει νέο άρθρο ή συνέντευξη, προσθέτεις εδώ ένα ίδιο μπλοκ!
+    // const pressGrid = document.getElementById("press-grid");
+  if (pressGrid && press) {
+    press.forEach(article => {
+      pressGrid.innerHTML += `
+        <div class="bg-[#12161f] border border-white/10 hover:border-amber-400/40 rounded-xl p-6 flex flex-col justify-between transition">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between text-xs">
+              <span class="text-amber-400 font-bold uppercase tracking-wider">${article.outlet}</span>
+              <span class="text-slate-500">${article.date}</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white leading-snug">“${article.title}”</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">${article.excerpt}</p>
+          </div>
+          <div class="pt-5">
+            <a href="${article.url}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-amber-400 hover:text-amber-300">
+              Read Full Feature →
+            </a>
+          </div>
+        </div>
+      `;
+    });
+  }Όποτε βγαίνει νέο άρθρο ή συνέντευξη, προσθέτεις εδώ ένα ίδιο μπλοκ!
   ]});

@@ -84,5 +84,14 @@ const SITE_DATA = {
       "Collaborations with Mike Stern, Ken Serio & Brian Charette",
       "Disney 100 Celebration & Fame: The Musical"
     ]
-  }
+  },
+  press: [
+    {
+      outlet: "JazzLatitude",
+      title: "Sakis Zachariades: From Thessaloniki to the World of Jazz Fusion",
+      date: "2026",
+      excerpt: "A comprehensive feature exploring Sakis Zachariades' four-decade musical journey, from his studies at GIT in Los Angeles to his contemporary jazz-rock fusion recordings and latest album ALIA.",
+      url: "https://jazzlatitude.com/sakis-zachariades-from-thessaloniki-to-the-world-of-jazz-fusion/"
+    }
+  ]
 };

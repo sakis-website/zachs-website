@@ -70,9 +70,10 @@ const SITE_DATA = {
     { id: "sH3ouONykOA", title: "Soundays – Live Performance", category: "Live Performances" }
   ],
   gallery: [
-    { src: "assets/photos/strandberg.jpg", caption: "Live Performance", category: "Live" },
-    { src: "assets/photos/_NIN8003.jpg", caption: "Stage Guitar Solo", category: "Live" },
+    { src: "assets/photos/SAKIS.jpg", caption: "Sakis Zachariades", category: "Live" },
+    { src: "assets/photos/technopolis.jpg", caption: "Stage Guitar Solo", category: "Live" },
     { src: "assets/photos/SAKIS STUD.jpg", caption: "Studio Session", category: "Studio" }
+  ],
   ],
   liveProject: {
     title: "Sakis Zachariades Jazz Fusion Quartet",

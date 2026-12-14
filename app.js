@@ -160,33 +160,34 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  const pressGrid = document.getElementById("press-grid");
-  if (pressGrid && press.length > 0) {
-    pressGrid.innerHTML = "";
-    press.forEach(article => {
-      pressGrid.innerHTML += `
-        <div class="bg-[#12161f] border border-white/10 rounded-xl p-6 flex flex-col justify-between">
-          <div class="space-y-2">
-            <div class="flex justify-between text-xs">
-              <span class="text-amber-400 font-bold uppercase">${article.outlet || ""}</span>
-              <span class="text-slate-500">${article.date || ""}</span>
-            </div>
-            <h3 class="font-display text-xl font-bold text-white">“${article.title || ""}”</h3>
-            <p class="text-sm text-slate-400">${article.excerpt || ""}</p>
-          </div>
-          <div class="pt-4">
-            <a href="${article.url || "#"}" target="_blank" rel="noopener" class="text-sm font-semibold text-amber-400 underline">Read Full Feature →</a>
-          </div>
-        </div>
-      `;
-    });
-  }
+  const liveSection = document.getElementById("live");
+  if (liveSection) {
+    let extrasBox = document.getElementById("live-extras");
+    if (!extrasBox) {
+      extrasBox = document.createElement("div");
+      extrasBox.id = "live-extras";
+      extrasBox.className = "mt-6 space-y-4";
+      const descEl = document.getElementById("live-desc");
+      if (descEl && descEl.parentNode) {
+        descEl.parentNode.insertBefore(extrasBox, descEl.nextSibling);
+      } else {
+        liveSection.appendChild(extrasBox);
+      }
+    }
 
-  const mobileBtn = document.getElementById("mobile-menu-btn");
-  const mobileMenu = document.getElementById("mobile-menu");
-  if (mobileBtn && mobileMenu) {
-    mobileBtn.addEventListener("click", () => {
-      mobileMenu.classList.toggle("hidden");
-    });
-  }
-});
+    const videoId = liveProject.liveVideoId || "2TJ1Fj4j-Gs";
+    const videoTitle = liveProject.liveVideoTitle || "New Stuff – Live Studio Session (Sakis Zachariades & Soundays)";
+    const aliaUrl = liveProject.aliaUrl || "https://album.link/ALIA";
+    const youtubeUrl = liveProject.youtubeUrl || "https://www.youtube.com/@sakiszachariades";
+
+    extrasBox.innerHTML = `
+      <div class="rounded-xl overflow-hidden border border-white/10 bg-[#12161f]">
+        <div class="aspect-video">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/${videoId}" title="${videoTitle}" frameborder="0" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="px-4 py-2.5 text-xs text-slate-300 font-medium">
+          ${videoTitle}
+        </div>
+      </div>
+      <div class="flex flex-wrap gap-3 pt-1 text-sm font-medium">
+        <a href="${aliaUrl}" target="_blank" rel="noopener" class="px-4 py-2 bg-

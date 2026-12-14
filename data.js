@@ -74,7 +74,6 @@ const SITE_DATA = {
     { src: "assets/photos/technopolis.jpg", caption: "Stage Guitar Solo", category: "Live" },
     { src: "assets/photos/SAKIS STUD.jpg", caption: "Studio Session", category: "Studio" }
   ],
-  ],
   liveProject: {
     title: "Sakis Zachariades Jazz Fusion Quartet",
     lineup: "Electric Guitar • Keyboards • Electric Bass • Drums",

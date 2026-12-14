@@ -1,5 +1,10 @@
 document.addEventListener("DOMContentLoaded", () => {
   const { profile, discography, videos, gallery, liveProject, press } = SITE_DATA;
+  const aboutImg = document.querySelector("#about img");
+  if (aboutImg && profile.portraitPhoto) {
+    aboutImg.src = profile.portraitPhoto;
+    aboutImg.onerror = () => { aboutImg.src = "assets/photos/SAKIS.jpg"; };
+  }
   document.getElementById("hero-bio").textContent = profile.shortBio;
   document.getElementById("epk-short-bio").textContent = profile.shortBio;
   document.getElementById("hero-video").src = `https://www.youtube.com/embed/${profile.featuredYoutubeId}`;

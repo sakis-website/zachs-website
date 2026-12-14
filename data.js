@@ -4,9 +4,9 @@ const SITE_DATA = {
     tagline: "Jazz Rock Fusion Guitarist | Composer | Performer | Educator",
     location: "Thessaloniki, Greece",
     email: "guitartis@gmail.com",
-    heroPhoto: "assets/photos/SAKIS.jpg",
+    heroPhoto: "assets/photos/strandberg.jpg",
     portraitPhoto: "assets/photos/SAKIS STUD.jpg",
-    livePhoto: "assets/photos/strandberg.jpg",
+    livePhoto: "assets/photos/_NIN8003.jpg",
     featuredYoutubeId: "FatvvQzEl3o",
     epkPdfUrl: "assets/epk/epk.pdf",
     bloggerUrl: "https://sakis-zachariades.blogspot.com/",
@@ -70,8 +70,8 @@ const SITE_DATA = {
     { id: "sH3ouONykOA", title: "Soundays – Live Performance", category: "Live Performances" }
   ],
   gallery: [
-    { src: "assets/photos/SAKIS.jpg", caption: "Sakis Zachariades", category: "Live" },
-    { src: "assets/photos/strandberg.jpg", caption: "Stage Guitar Solo", category: "Live" },
+    { src: "assets/photos/strandberg.jpg", caption: "Live Performance", category: "Live" },
+    { src: "assets/photos/_NIN8003.jpg", caption: "Stage Guitar Solo", category: "Live" },
     { src: "assets/photos/SAKIS STUD.jpg", caption: "Studio Session", category: "Studio" }
   ],
   liveProject: {

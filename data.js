@@ -4,6 +4,7 @@ const SITE_DATA = {
     tagline: "Jazz Rock Fusion Guitarist | Composer | Performer | Educator",
     location: "Thessaloniki, Greece",
     email: "guitartis@gmail.com",
+    websiteUrl: "https://zachs-website.guitartis.workers.dev/",
     heroPhoto: "assets/photos/strandberg.jpg",
     portraitPhoto: "assets/photos/SAKIS STUD.jpg",
     livePhoto: "assets/photos/_NIN8003.jpg",

@@ -78,6 +78,10 @@ const SITE_DATA = {
     title: "Sakis Zachariades Jazz Fusion Quartet",
     lineup: "Electric Guitar • Keyboards • Electric Bass • Drums",
     description: "Original compositions from ALIA, End of Silence, Navigator, and Soundays performed live for festivals, concert halls, and music clubs.",
+    liveVideoId: "2TJ1Fj4j-Gs",
+    liveVideoTitle: "New Stuff – Live Studio Session (Sakis Zachariades & Soundays)",
+    aliaUrl: "https://album.link/ALIA",
+    youtubeUrl: "https://www.youtube.com/@sakiszachariades",
     highlights: [
       "~50 live performances per year across Greece and Europe",
       "Thessaloniki Concert Hall, Lycabettus Theatre, Technopolis & Kyttaro Club",

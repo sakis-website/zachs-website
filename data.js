@@ -5,7 +5,7 @@ const SITE_DATA = {
     location: "Thessaloniki, Greece",
     email: "guitartis@gmail.com",
     heroPhoto: "assets/photos/strandberg.jpg",
-    portraitPhoto: "assets/photos/studio-1.jpg",
+    portraitPhoto: "assets/photos/SAKIS STUD.jpg",
     livePhoto: "assets/photos/_NIN8003.jpg",
     featuredYoutubeId: "FatvvQzEl3o",
     epkPdfUrl: "assets/epk/epk.pdf",
@@ -72,7 +72,7 @@ const SITE_DATA = {
   gallery: [
     { src: "assets/photos/strandberg.jpg", caption: "Live Performance", category: "Live" },
     { src: "assets/photos/_NIN8003.jpg", caption: "Stage Guitar Solo", category: "Live" },
-    { src: "assets/photos/studio-1.jpg", caption: "Studio Session", category: "Studio" }
+    { src: "assets/photos/SAKIS STUD.jpg", caption: "Studio Session", category: "Studio" }
   ],
   liveProject: {
     title: "Sakis Zachariades Jazz Fusion Quartet",
